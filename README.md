@@ -1,2 +1,2 @@
 # reAction
-Diving deep into React Basics
+Diving deep into React JS
